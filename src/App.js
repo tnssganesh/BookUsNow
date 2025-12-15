@@ -24,8 +24,7 @@ function App() {
         <Header />{/* ... Header and other structure ... */}
           <Routes>
             {/* ... Auth Routes ... */}
-            <Route path="/login" element={<Login />} />
-            <Route path="/signup" element={<Signup />} />
+           
             {/* Update the Protected Route */}
             <Route path="/" element={<PrivateRoute> <Home /> </PrivateRoute>}  />
             <Route path="/category/live-shows" element={<CategoryPage categoryName="Live shows" />} />
