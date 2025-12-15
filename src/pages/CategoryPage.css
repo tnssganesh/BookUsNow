@@ -1,0 +1,39 @@
+/* src/pages/CategoryPage.css */
+
+.category-page-container {
+    min-height: 80vh;
+    padding: 30px 50px;
+    font-family: 'Inter', sans-serif;
+}
+
+.category-page-container h1 {
+    font-size: 2.5rem;
+    color: #1E2022;
+    margin-bottom: 10px;
+}
+
+.event-count-message {
+    font-size: 1rem;
+    color: #989090;
+    margin-bottom: 30px;
+}
+
+.category-events-grid {
+    /* Uses the same responsive grid layout as the UpcomingEventsList */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.no-events-message {
+    color: #989090;
+    font-style: italic;
+    padding: 50px 0;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .category-page-container {
+        padding: 20px;
+    }
+}

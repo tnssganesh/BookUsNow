@@ -1,0 +1,108 @@
+/* src/pages/AuthForms.css */
+
+:root {
+    --logo-color: #CF2D2D; /* Specified logo color */
+    --background-color: #ffffff;
+    --stroke-color: #B0BABF;
+    --heading-color: #1E2022;
+    --error-color: #ff4d4f;
+    --success-color: #52c41a;
+}
+
+.auth-page-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f7f7f7; /* Light gray background */
+    font-family: 'Inter', sans-serif;
+}
+
+.auth-form-card {
+    background-color: var(--background-color);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    border: 1px solid var(--stroke-color);
+}
+
+.auth-form-card h2 {
+    color: var(--heading-color);
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--heading-color);
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--stroke-color);
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.primary-button {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--logo-color);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+.primary-button:hover:not(:disabled) {
+    background-color: #a32424; /* Darker red on hover */
+}
+
+.primary-button:disabled {
+    background-color: #cf9c9c;
+    cursor: not-allowed;
+}
+
+.error-message {
+    color: var(--error-color);
+    background-color: #fff0f1;
+    border: 1px solid var(--error-color);
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+}
+
+.success-message {
+    color: var(--success-color);
+    background-color: #f6ffed;
+    border: 1px solid var(--success-color);
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+}
+
+.auth-footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9rem;
+}
+
+.auth-footer a {
+    color: var(--logo-color);
+    text-decoration: none;
+    font-weight: bold;
+}

@@ -1,0 +1,86 @@
+/* src/components/EventCard.css */
+
+:root {
+    --logo-color: #CF2D2D; 
+    --heading-color: #1E2022;
+    --subtitle-color: #989090; 
+    --stroke-color: #B0BABF;
+    --background-color: #ffffff;
+}
+
+/* Base Card Styling */
+.event-card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    /* Max-width is useful for grid items to prevent stretching */
+    max-width: 300px; 
+    
+    background-color: var(--background-color);
+    border: 1px solid var(--stroke-color); /* Stroke/border color */
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s, box-shadow 0.2s;
+    font-family: 'Inter', sans-serif; /* Specified font */
+}
+
+.event-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* Thumbnail/Cover Styling */
+.event-card-thumbnail {
+    position: relative;
+    width: 100%;
+    height: 180px; /* Standard aspect ratio for a thumbnail */
+    background-size: cover;
+    background-position: center;
+    background-color: #e0e0e0; /* Fallback color */
+}
+
+.thumbnail-info-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 8px 12px;
+    background-color: rgba(0, 0, 0, 0.65); /* Dark overlay for contrast */
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* Details Section */
+.event-card-details {
+    padding: 15px;
+}
+
+.event-name {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--heading-color); /* Heading color */
+    margin-bottom: 8px;
+    /* Limit lines to keep card height consistent */
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.event-location-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+    color: var(--subtitle-color); /* Subtitle color */
+    margin-top: 5px;
+}
+
+.event-location-info i {
+    margin-right: 4px;
+    font-size: 0.8rem;
+}

@@ -1,0 +1,37 @@
+/* src/components/EventsList.css */
+
+.upcoming-events-section {
+    padding: 20px 0;
+}
+
+.section-header {
+    margin-bottom: 20px;
+}
+
+.upcoming-grid {
+    /* Use a responsive grid similar to the BookNest project */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    /* Enforce vertical scrollable format as per requirement */
+}
+
+/* Loading Spinner Styling */
+.loading-spinner-container {
+    text-align: center;
+    padding: 20px;
+    color: #CF2D2D; /* Use logo color for visual consistency */
+}
+
+.loading-spinner {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.end-of-list {
+    text-align: center;
+    padding: 20px;
+    color: #989090;
+}
+
+/* Ensure EventCard.js CSS is also imported or defined elsewhere */

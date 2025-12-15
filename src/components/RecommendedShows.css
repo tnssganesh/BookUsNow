@@ -1,0 +1,52 @@
+/* src/components/RecommendedShows.css */
+
+:root {
+    --logo-color: #CF2D2D; /* Logo color */
+    --heading-color: #1E2022; /* Heading color */
+}
+
+.recommended-shows-section {
+    padding: 20px 0;
+    font-family: 'Inter', sans-serif;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.section-header h2 {
+    color: var(--heading-color);
+}
+
+.section-header .see-all {
+    color: var(--logo-color); /* Use accent color */
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    padding-right: 15px; /* Visual spacing */
+}
+
+.horizontal-scroll-list {
+    display: flex;
+    /* Enables horizontal scrolling functionality */
+    overflow-x: scroll; 
+    gap: 20px;
+    padding-bottom: 10px; 
+    
+    /* Hides the scrollbar visually while keeping the scroll functionality */
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+
+.horizontal-scroll-list::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Opera */
+}
+
+/* Ensure the EventCard component inside the scroll list maintains a fixed width */
+.horizontal-scroll-list .event-card {
+    flex: 0 0 auto; 
+    width: 280px; /* Fixed width for horizontal items */
+}

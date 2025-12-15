@@ -1,0 +1,128 @@
+/* src/components/Header.css */
+
+:root {
+    --logo-color: #CF2D2D;
+    --heading-color: #1E2022;
+    --stroke-color: #B0BABF;
+}
+
+.main-header {
+    width: 100%;
+    background-color: #ffffff;
+    border-bottom: 1px solid var(--stroke-color);
+    font-family: 'Inter', sans-serif;
+    padding: 0 50px; /* Match main content padding */
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--logo-color);
+    text-decoration: none;
+}
+
+.location-selector {
+    color: var(--heading-color);
+    font-weight: 500;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.location-selector i {
+    margin-right: 5px;
+}
+
+.location-icon {
+    margin-left: 5px;
+    font-size: 0.7rem;
+}
+
+.auth-links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.nav-link {
+    color: var(--heading-color);
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.sign-in-button, .sign-out-button {
+    background-color: transparent;
+    border: 1px solid var(--stroke-color);
+    color: var(--heading-color);
+    padding: 8px 15px;
+    border-radius: 4px;
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: all 0.2s;
+}
+
+.sign-in-button:hover, .sign-out-button:hover {
+    background-color: #f5f5f5;
+}
+
+/* Category Navigation */
+.category-nav {
+    border-top: 1px solid var(--stroke-color);
+}
+
+.category-list {
+    display: flex;
+    list-style: none;
+    padding: 10px 0;
+    overflow-x: auto; /* Enable horizontal scrolling on small screens */
+    white-space: nowrap;
+}
+
+.category-list li a {
+    text-decoration: none;
+    color: var(--heading-color);
+    padding: 8px 15px;
+    display: block;
+    font-size: 0.9rem;
+    transition: color 0.2s;
+}
+
+.category-list li a:hover {
+    color: var(--logo-color);
+    font-weight: bold;
+}
+
+/* Mobile Responsiveness for Header */
+@media (max-width: 768px) {
+    .main-header {
+        padding: 0 20px;
+    }
+    
+    .header-top {
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .location-selector, .auth-links {
+        margin-top: 10px;
+    }
+
+    .auth-links {
+        /* Pushing location and auth links to next line */
+        width: 100%; 
+        justify-content: space-around;
+        padding-bottom: 10px;
+    }
+
+    .category-nav {
+        display: none; /* Often hidden behind a hamburger menu on mobile for simplicity */
+    }
+}

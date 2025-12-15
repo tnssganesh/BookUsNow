@@ -1,0 +1,44 @@
+/* src/components/Footer.css */
+
+.main-footer {
+    width: 100%;
+    background-color: #f7f7f7;
+    border-top: 1px solid var(--stroke-color);
+    color: #666;
+    padding: 20px 50px;
+    font-family: 'Inter', sans-serif;
+    font-size: 0.9rem;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px; /* Center content on wide screens */
+    margin: 0 auto;
+}
+
+.footer-nav a {
+    color: #666;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: color 0.2s;
+}
+
+.footer-nav a:hover {
+    color: var(--logo-color);
+}
+
+@media (max-width: 768px) {
+    .main-footer {
+        padding: 20px;
+    }
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+    .footer-nav a {
+        margin: 0 10px;
+    }
+}

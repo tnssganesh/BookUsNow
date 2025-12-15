@@ -1,0 +1,66 @@
+/* Styling based on Design Specifications  */
+.event-card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    /* Max-width is useful for grid items to prevent stretching */
+    max-width: 300px; 
+    
+    background-color: var(--color-background, #ffffff);
+    border: 1px solid var(--color-stroke, #B0BABF); /* Stroke/border color [cite: 130] */
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+    font-family: 'Inter', sans-serif; /* Specified font [cite: 125] */
+}
+
+.event-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.event-card-thumbnail {
+    position: relative;
+    width: 100%;
+    /* Maintain a typical card image aspect ratio */
+    height: 180px; 
+    background-size: cover;
+    background-position: center;
+    background-color: #f0f0f0; /* Fallback color */
+}
+
+.thumbnail-info-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 8px 12px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+}
+
+.event-card-details {
+    padding: 15px;
+}
+
+.event-name {
+    font-size: 1.15rem;
+    color: var(--color-heading, #1E2022); /* Heading color [cite: 126] */
+    margin-bottom: 8px;
+}
+
+.event-location-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+    color: var(--color-subtitle, #989090); /* Subtitle color [cite: 127] */
+}
+
+.event-distance {
+    white-space: nowrap;
+}

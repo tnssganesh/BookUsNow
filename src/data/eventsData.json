@@ -1,0 +1,153 @@
+
+
+{
+  "recommended": [
+    {
+      "eventName": "Tech Summit 2024",
+      "cityName": "Bengaluru",
+      "date": "2024-11-20T10:00:00.000Z",
+      "weather": "Sunny 28C",
+      "distanceKm": "5.5",
+      "img_url": "https://toktimes.com/wp-content/uploads/2024/05/Tech-Summit-San-Francisco-2024.jpg",
+      "category": "Events" 
+    },
+    {
+      "eventName": "Standup Comedy Night",
+      "cityName": "Mumbai",
+      "date": "2024-11-22T19:30:00.000Z",
+      "weather": "Clear 24C",
+      "distanceKm": "12.8",
+      "img_url": "https://th.bing.com/th/id/OIP.jJAKPjPN9l0USb50DUoR1wHaKA?w=208&h=281&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3",
+      "category": "Live shows"
+    },
+    {
+      "eventName": "Classical Music Festival",
+      "cityName": "Chennai",
+      "date": "2024-11-25T18:00:00.000Z",
+      "weather": "Cloudy 30C",
+      "distanceKm": "25.0",
+      "img_url": "https://c8.alamy.com/comp/2E92X4Y/classical-music-festival-flat-poster-with-musicians-of-symphonic-orchestra-and-conductor-vector-illustration-2E92X4Y.jpg",
+      "category": "Live shows"
+    },
+    {
+      "eventName": "Local Art Exhibition",
+      "cityName": "Pune",
+      "date": "2024-11-28T11:00:00.000Z",
+      "weather": "Windy 20C",
+      "distanceKm": "8.1",
+      "img_url": "https://img.freepik.com/premium-psd/art-exhibition-poster-template_23-2151558350.jpg?w=2000",
+      "category": "Activities"
+    },
+    {
+      "eventName": "Marathon Race 10K",
+      "cityName": "Delhi",
+      "date": "2024-12-01T06:00:00.000Z",
+      "weather": "Foggy 15C",
+      "distanceKm": "40.2",
+      "img_url": "https://tse4.mm.bing.net/th/id/OIP.nz5deUekhV8zeRJWEJ1tuQHaEp?cb=ucfimg2&ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "category": "Sports"
+    },
+    {
+      "eventName": "Gourmet Food Fair",
+      "cityName": "Hyderabad",
+      "date": "2024-12-05T14:00:00.000Z",
+      "weather": "Warm 27C",
+      "distanceKm": "15.7",
+      "img_url": "https://i.pinimg.com/736x/cf/fb/fa/cffbfae1e41f32ce08c52047ec324f43.jpg",
+      "category": "Activities"
+    },
+    {
+      "eventName": "Book Reading and Signing",
+      "cityName": "Kolkata",
+      "date": "2024-12-08T17:00:00.000Z",
+      "weather": "Mild 22C",
+      "distanceKm": "3.9",
+      "img_url": "https://d3jmn01ri1fzgl.cloudfront.net/photoadking/webp_thumbnail/red-and-purple-book-signing-poster-template-7l1fn36aeb6b52.webp",
+      "category": "Events"
+    },
+    {
+      "eventName": "Outdoor Adventure Meetup",
+      "cityName": "Jaipur",
+      "date": "2024-12-12T09:00:00.000Z",
+      "weather": "Dry 18C",
+      "distanceKm": "50.0",
+      "img_url": "https://tse3.mm.bing.net/th/id/OIP.mfp_pUGmqXBY3-3JqUSS8wHaKe?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "category": "Activities"
+    }
+  ],
+  "upcoming": [
+    {
+      "eventName": "Winter Wonderland Fair",
+      "cityName": "West Douglas",
+      "date": "2024-03-24T00:00:00.000Z",
+      "weather": "Snowy 26C",
+      "distanceKm": "4264.1",
+      "img_url": "https://d1csarkz8obe9u.cloudfront.net/posterpreviews/winter-wonderland-flyer-design-template-871bc93f0fde04432710dde6c8f1f55b_screen.jpg?ts=1637019219",
+      "category": "Events"
+    },
+    {
+      "eventName": "Global Tech Conference",
+      "cityName": "New York",
+      "date": "2024-04-10T00:00:00.000Z",
+      "weather": "Rainy 15C",
+      "distanceKm": "7000.5",
+      "img_url": "https://tse4.mm.bing.net/th/id/OIP.4jChOsDkGouIrWBN-qnmdwHaNM?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "category": "Streams"
+    },
+    {
+      "eventName": "Jazz Night Live",
+      "cityName": "London",
+      "date": "2024-05-01T00:00:00.000Z",
+      "weather": "Cloudy 18C",
+      "distanceKm": "8500.2",
+      "img_url": "https://as2.ftcdn.net/v2/jpg/02/95/38/05/1000_F_295380540_TrAVpbroRSqXNj6UlvbHetEVnAmNxBSH.jpg",
+      "category": "Live shows"
+    },
+    {
+      "eventName": "Summer Music Bash",
+      "cityName": "Los Angeles",
+      "date": "2024-06-15T00:00:00.000Z",
+      "weather": "Hot 35C",
+      "distanceKm": "12000.9",
+      "img_url": "https://image.seapik.com/template/edit/20240605/sm/creative-retro-blue-and-green-poster-for-a-summer-music-bash_66837.jpg",
+      "category": "Live shows"
+    },
+    {
+      "eventName": "Developer Workshop Series",
+      "cityName": "Seattle",
+      "date": "2024-07-28T00:00:00.000Z",
+      "weather": "Mild 20C",
+      "distanceKm": "11500.4",
+      "img_url": "https://tse4.mm.bing.net/th/id/OIP.v6PzfCaeMJsi5kbBkPPUmQHaNL?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "category": "Events"
+    },
+    {
+    "eventName": "Inception Re-Release",
+    "cityName": "Los Angeles",
+    "date": "2024-08-10T00:00:00.000Z",
+    "weather": "Warm 27C",
+    "distanceKm": "13200.8",
+    "img_url": "https://mir-s3-cdn-cf.behance.net/projects/max_808/64aaab181461567.Y3JvcCw2MjgsNDkxLDIxMywxOTQ.png",
+    "category": "Movies"
+  },
+  {
+    "eventName": "Avengers Marathon Night",
+    "cityName": "New York",
+    "date": "2024-08-18T00:00:00.000Z",
+    "weather": "Humid 24C",
+    "distanceKm": "12500.2",
+    "img_url": "https://s3.drafthouse.com/images/made/avengers-endgame-banner-top2_1050_591_81_s_c1.jpg",
+    "category": "Movies"
+  }
+  ,
+  {
+    "eventName": "Champions League Final Screening",
+    "cityName": "Istanbul",
+    "date": "2024-06-01T00:00:00.000Z",
+    "weather": "Pleasant 22C",
+    "distanceKm": "4500.3",
+    "img_url": "https://www.mancity.com/meta/media/1g1lsa4o/abu-dhabi_landscape_live_screening_ucl_final.jpg",
+    "category": "Sports"
+  }
+  ]
+}

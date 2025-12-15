@@ -1,0 +1,20 @@
+/* src/pages/EventsPage.css */
+
+.events-page-container {
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    background-color: #ffffff; /* Specified background color */
+}
+
+/* Ensure the main content has padding, but the banner is full-width */
+.events-content {
+    padding: 0 50px; /* Desktop side padding */
+}
+
+/* Media Query for Mobile View */
+@media (max-width: 768px) {
+    .events-content {
+        padding: 0 20px; /* Reduced padding on mobile */
+    }
+}

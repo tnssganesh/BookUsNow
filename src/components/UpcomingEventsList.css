@@ -1,0 +1,46 @@
+/* src/components/UpcomingEventsList.css */
+
+:root {
+    --logo-color: #CF2D2D; 
+    --heading-color: #1E2022;
+    --subtitle-color: #989090; /* Subtitle color */
+}
+
+.upcoming-events-section {
+    padding: 20px 0;
+    margin-top: 30px;
+    font-family: 'Inter', sans-serif;
+}
+
+/* Reuses section-header style from RecommendedShows */
+
+.upcoming-grid {
+    display: grid;
+    /* Responsive grid: 280px minimum card width, auto-fit ensures responsiveness */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 20px 0;
+    /* Minimum height helps ensure the Intersection Observer can detect scrolling */
+    min-height: 500px; 
+}
+
+/* Loading Spinner Styling */
+.loading-spinner-container {
+    text-align: center;
+    padding: 20px;
+    color: var(--logo-color);
+}
+
+.loading-spinner {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+/* End-of-List Message */
+.end-of-list {
+    text-align: center;
+    padding: 20px;
+    color: var(--subtitle-color);
+    font-size: 1rem;
+    font-weight: 500;
+}
